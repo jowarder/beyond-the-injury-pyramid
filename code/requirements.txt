@@ -1,0 +1,19 @@
+# Packages imported by the code in this package. Versions were not pinned at run time;
+# spaCy and textstat versions are recorded in data/processed/doc_rules_meta.json of the study repository.
+numpy
+pandas
+pyarrow
+scipy
+scikit-learn
+lightgbm
+statsmodels
+patsy
+matplotlib
+requests
+pyyaml
+spacy
+textstat
+vaderSentiment
+datasketch
+sentence-transformers
+torch
