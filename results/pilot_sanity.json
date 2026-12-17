@@ -1,0 +1,192 @@
+{
+ "n_reports": 242608,
+ "n_primary_train_origins": 120469,
+ "events": 5019,
+ "base_rate": 0.04166,
+ "prevalence_gate": {
+  "R1 hedge (share of reports with >=1)": {
+   "prevalence": 0.0286,
+   "passes_1pct_gate": true
+  },
+  "R2 numeric token": {
+   "prevalence": 0.4234,
+   "passes_1pct_gate": true
+  },
+  "R2 entity": {
+   "prevalence": 0.4248,
+   "passes_1pct_gate": true
+  },
+  "R2 equipment regex": {
+   "prevalence": 0.1166,
+   "passes_1pct_gate": true
+  },
+  "R3 passive clause": {
+   "prevalence": 0.2677,
+   "passes_1pct_gate": true
+  },
+  "R4 human agent subject": {
+   "prevalence": 0.656,
+   "passes_1pct_gate": true
+  },
+  "R5 causal connective": {
+   "prevalence": 0.243,
+   "passes_1pct_gate": true
+  },
+  "R6 normalization marker": {
+   "prevalence": 0.013,
+   "passes_1pct_gate": true
+  }
+ },
+ "univariate": {
+  "R1_hedge_level": {
+   "auroc": 0.4322,
+   "auprc": 0.0396,
+   "spearman_with_log_hours": -0.161
+  },
+  "R1_hedge_drift": {
+   "auroc": 0.4965,
+   "auprc": 0.0499,
+   "spearman_with_log_hours": 0.012
+  },
+  "R2a_num_level": {
+   "auroc": 0.6015,
+   "auprc": 0.0586,
+   "spearman_with_log_hours": 0.159
+  },
+  "R2a_num_drift": {
+   "auroc": 0.4914,
+   "auprc": 0.0477,
+   "spearman_with_log_hours": -0.005
+  },
+  "R2b_ent_level": {
+   "auroc": 0.5882,
+   "auprc": 0.0592,
+   "spearman_with_log_hours": 0.135
+  },
+  "R2b_ent_drift": {
+   "auroc": 0.4987,
+   "auprc": 0.0511,
+   "spearman_with_log_hours": 0.009
+  },
+  "R2c_equip_level": {
+   "auroc": 0.598,
+   "auprc": 0.0605,
+   "spearman_with_log_hours": 0.19
+  },
+  "R2c_equip_drift": {
+   "auroc": 0.4911,
+   "auprc": 0.0511,
+   "spearman_with_log_hours": 0.009
+  },
+  "R3_passive_level": {
+   "auroc": 0.5432,
+   "auprc": 0.053,
+   "spearman_with_log_hours": 0.127
+  },
+  "R3_passive_drift": {
+   "auroc": 0.5062,
+   "auprc": 0.0506,
+   "spearman_with_log_hours": 0.015
+  },
+  "R4_agency_level": {
+   "auroc": 0.4617,
+   "auprc": 0.0407,
+   "spearman_with_log_hours": 0.079
+  },
+  "R4_agency_drift": {
+   "auroc": 0.4934,
+   "auprc": 0.0465,
+   "spearman_with_log_hours": -0.0
+  },
+  "R5_causal_level": {
+   "auroc": 0.4891,
+   "auprc": 0.0532,
+   "spearman_with_log_hours": 0.018
+  },
+  "R5_causal_drift": {
+   "auroc": 0.5062,
+   "auprc": 0.0571,
+   "spearman_with_log_hours": 0.007
+  },
+  "R6_normal_level": {
+   "auroc": 0.4042,
+   "auprc": 0.0398,
+   "spearman_with_log_hours": -0.234
+  },
+  "R6_normal_drift": {
+   "auroc": 0.4918,
+   "auprc": 0.0522,
+   "spearman_with_log_hours": 0.01
+  },
+  "R7_mtld_level": {
+   "auroc": 0.5136,
+   "auprc": 0.0399,
+   "spearman_with_log_hours": 0.064
+  },
+  "R7_mtld_drift": {
+   "auroc": 0.4995,
+   "auprc": 0.0425,
+   "spearman_with_log_hours": 0.004
+  },
+  "R8_fk_level": {
+   "auroc": 0.5056,
+   "auprc": 0.0393,
+   "spearman_with_log_hours": 0.092
+  },
+  "R8_fk_drift": {
+   "auroc": 0.4957,
+   "auprc": 0.0416,
+   "spearman_with_log_hours": 0.005
+  },
+  "R9_template_level": {
+   "auroc": 0.4743,
+   "auprc": 0.0451,
+   "spearman_with_log_hours": -0.114
+  },
+  "R9_template_drift": {
+   "auroc": 0.4825,
+   "auprc": 0.0475,
+   "spearman_with_log_hours": 0.019
+  },
+  "R10_len_level": {
+   "auroc": 0.5451,
+   "auprc": 0.0446,
+   "spearman_with_log_hours": 0.214
+  },
+  "R10_len_drift": {
+   "auroc": 0.4962,
+   "auprc": 0.0423,
+   "spearman_with_log_hours": 0.007
+  },
+  "R2_specificity_level": {
+   "auroc": 0.6072,
+   "auprc": 0.0611,
+   "spearman_with_log_hours": 0.188
+  },
+  "R2_specificity_drift": {
+   "auroc": 0.4951,
+   "auprc": 0.05,
+   "spearman_with_log_hours": 0.001
+  },
+  "B_n_narr_w8": {
+   "auroc": 0.7431,
+   "auprc": 0.1412,
+   "spearman_with_log_hours": 0.661
+  },
+  "B_serious_w8": {
+   "auroc": 0.5783,
+   "auprc": 0.0657,
+   "spearman_with_log_hours": 0.268
+  },
+  "B_ss_w8": {
+   "auroc": 0.69,
+   "auprc": 0.1067,
+   "spearman_with_log_hours": 0.46
+  },
+  "B_log_hours_w8": {
+   "auroc": 0.7415,
+   "auprc": 0.1335,
+   "spearman_with_log_hours": 1.0
+  }
+ }
+}

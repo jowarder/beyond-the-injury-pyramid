@@ -1,0 +1,84 @@
+[8s] none   forecast   temporal T base=0.0350 text=0.1133 d=+0.0784 donor=+0.0177 rocB=0.500 rocT=0.750
+[13s] none   forecast   temporal C base=0.0350 text=0.0701 d=+0.0352 donor=+0.0083 rocB=0.500 rocT=0.681
+[19s] none   forecast   random   T base=0.0387 text=0.1495 d=+0.1109 donor=+0.0241 rocB=0.500 rocT=0.795
+[23s] none   forecast   random   C base=0.0387 text=0.0765 d=+0.0379 donor=+0.0052 rocB=0.500 rocT=0.698
+[31s] none   nogap      temporal T base=0.0358 text=0.1159 d=+0.0801 donor=+0.0199 rocB=0.500 rocT=0.754
+[36s] none   nogap      temporal C base=0.0358 text=0.0720 d=+0.0362 donor=+0.0106 rocB=0.500 rocT=0.684
+[43s] none   nogap      random   T base=0.0404 text=0.1749 d=+0.1345 donor=+0.0255 rocB=0.500 rocT=0.803
+[46s] none   nogap      random   C base=0.0404 text=0.0898 d=+0.0494 donor=+0.0061 rocB=0.500 rocT=0.715
+[54s] none   concurrent temporal T base=0.0507 text=0.1494 d=+0.0987 donor=+0.0199 rocB=0.500 rocT=0.740
+[58s] none   concurrent temporal C base=0.0507 text=0.0953 d=+0.0446 donor=+0.0078 rocB=0.500 rocT=0.687
+[65s] none   concurrent random   T base=0.0540 text=0.1742 d=+0.1202 donor=+0.0251 rocB=0.500 rocT=0.735
+[68s] none   concurrent random   C base=0.0540 text=0.0957 d=+0.0417 donor=+0.0039 rocB=0.500 rocT=0.676
+[78s] weak   forecast   temporal T base=0.1358 text=0.1320 d=-0.0038 donor=-0.0039 rocB=0.764 rocT=0.771
+[85s] weak   forecast   temporal C base=0.1358 text=0.1344 d=-0.0014 donor=-0.0013 rocB=0.764 rocT=0.762
+[93s] weak   forecast   random   T base=0.1522 text=0.1617 d=+0.0096 donor=-0.0010 rocB=0.804 rocT=0.804
+[98s] weak   forecast   random   C base=0.1522 text=0.1458 d=-0.0063 donor=-0.0026 rocB=0.804 rocT=0.802
+[107s] weak   nogap      temporal T base=0.1456 text=0.1411 d=-0.0046 donor=-0.0041 rocB=0.777 rocT=0.780
+[112s] weak   nogap      temporal C base=0.1456 text=0.1414 d=-0.0042 donor=+0.0002 rocB=0.777 rocT=0.776
+[120s] weak   nogap      random   T base=0.1777 text=0.1813 d=+0.0037 donor=-0.0087 rocB=0.807 rocT=0.812
+[125s] weak   nogap      random   C base=0.1777 text=0.1846 d=+0.0070 donor=-0.0016 rocB=0.807 rocT=0.805
+[135s] weak   concurrent temporal T base=0.1977 text=0.1839 d=-0.0139 donor=-0.0019 rocB=0.777 rocT=0.778
+[142s] weak   concurrent temporal C base=0.1977 text=0.1965 d=-0.0013 donor=-0.0024 rocB=0.777 rocT=0.777
+[150s] weak   concurrent random   T base=0.2162 text=0.2084 d=-0.0077 donor=+0.0031 rocB=0.772 rocT=0.774
+[155s] weak   concurrent random   C base=0.2162 text=0.2072 d=-0.0089 donor=-0.0053 rocB=0.772 rocT=0.771
+[172s] strong forecast   temporal T base=0.1545 text=0.1512 d=-0.0033 donor=-0.0023 rocB=0.765 rocT=0.765
+[186s] strong forecast   temporal C base=0.1545 text=0.1538 d=-0.0007 donor=-0.0030 rocB=0.765 rocT=0.766
+[200s] strong forecast   random   T base=0.1963 text=0.1860 d=-0.0103 donor=-0.0020 rocB=0.816 rocT=0.814
+[213s] strong forecast   random   C base=0.1963 text=0.1907 d=-0.0056 donor=-0.0015 rocB=0.816 rocT=0.818
+[231s] strong nogap      temporal T base=0.1665 text=0.1618 d=-0.0047 donor=-0.0026 rocB=0.781 rocT=0.780
+[244s] strong nogap      temporal C base=0.1665 text=0.1658 d=-0.0008 donor=-0.0008 rocB=0.781 rocT=0.781
+[260s] strong nogap      random   T base=0.2393 text=0.2272 d=-0.0121 donor=-0.0093 rocB=0.823 rocT=0.824
+[272s] strong nogap      random   C base=0.2393 text=0.2353 d=-0.0040 donor=-0.0050 rocB=0.823 rocT=0.824
+[289s] strong concurrent temporal T base=0.2176 text=0.2195 d=+0.0019 donor=+0.0036 rocB=0.823 rocT=0.823
+[303s] strong concurrent temporal C base=0.2176 text=0.2222 d=+0.0046 donor=+0.0033 rocB=0.823 rocT=0.825
+[318s] strong concurrent random   T base=0.2496 text=0.2503 d=+0.0007 donor=+0.0004 rocB=0.822 rocT=0.822
+[330s] strong concurrent random   C base=0.2496 text=0.2494 d=-0.0002 donor=-0.0011 rocB=0.822 rocT=0.821
+{
+ "auprc_full_B": 0.15449884069586087,
+ "auroc_full_B": 0.7654746193644799,
+ "families": {
+  "exposure": {
+   "n_features": 16,
+   "auprc_without": 0.14835611431602808,
+   "loss_without": 0.006142726379832791,
+   "auprc_alone": 0.15660730289136532,
+   "auroc_alone": 0.7651054388298342
+  },
+  "injury history": {
+   "n_features": 15,
+   "auprc_without": 0.15153226347245835,
+   "loss_without": 0.0029665772234025167,
+   "auprc_alone": 0.15246291648251822,
+   "auroc_alone": 0.7668434459964317
+  },
+  "enforcement": {
+   "n_features": 24,
+   "auprc_without": 0.1498225322993294,
+   "loss_without": 0.0046763083965314645,
+   "auprc_alone": 0.12080595829743271,
+   "auroc_alone": 0.7380036357186954
+  },
+  "ownership change": {
+   "n_features": 4,
+   "auprc_without": 0.1497973420111275,
+   "loss_without": 0.0047014986847333795,
+   "auprc_alone": 0.03606406487882562,
+   "auroc_alone": 0.4815064113968075
+  },
+  "report volume and length": {
+   "n_features": 4,
+   "auprc_without": 0.1543282054258465,
+   "loss_without": 0.00017063527001437429,
+   "auprc_alone": 0.13896166850403963,
+   "auroc_alone": 0.7512021963152293
+  },
+  "mine type and location": {
+   "n_features": 4,
+   "auprc_without": 0.15432543034247492,
+   "loss_without": 0.00017341035338594435,
+   "auprc_alone": 0.0831550964948228,
+   "auroc_alone": 0.6973317149233678
+  }
+ }
+}

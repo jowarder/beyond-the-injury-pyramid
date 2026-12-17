@@ -1,0 +1,6 @@
+qwen3.8:27b P0: 200/200  0.33/s  eta 0.0 h
+done 200 in 10.1 min -> C:\Users\Rafiul\Desktop\extended_paper\08Dec2026_research_paper\results\llm_raw\qwen3.8_27b\P0_sub.jsonl
+gemma4:31b P0: 200/200  0.31/s  eta 0.0 h
+done 200 in 10.8 min -> C:\Users\Rafiul\Desktop\extended_paper\08Dec2026_research_paper\results\llm_raw\gemma4_31b\P0_sub.jsonl
+gpt-oss:20b P0: 200/200  0.52/s  eta 0.0 h
+done 200 in 6.5 min -> C:\Users\Rafiul\Desktop\extended_paper\08Dec2026_research_paper\results\llm_raw\gpt-oss_20b\P0_sub.jsonl

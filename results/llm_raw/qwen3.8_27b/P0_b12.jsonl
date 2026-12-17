@@ -1,0 +1,10 @@
+{"row": 67546, "ok": true, "out": {"causes": 2, "uncertainty": false, "equipment_id": false, "corrective_action": false}, "tries": 1, "ms": 27159}
+{"row": 69154, "ok": true, "out": {"causes": 1, "uncertainty": false, "equipment_id": false, "corrective_action": false}, "tries": 1, "ms": 4775}
+{"row": 82873, "ok": true, "out": {"causes": 1, "uncertainty": false, "equipment_id": false, "corrective_action": false}, "tries": 1, "ms": 4589}
+{"row": 202231, "ok": true, "out": {"causes": 1, "uncertainty": false, "equipment_id": false, "corrective_action": false}, "tries": 1, "ms": 4557}
+{"row": 211915, "ok": true, "out": {"causes": 1, "uncertainty": false, "equipment_id": false, "corrective_action": false}, "tries": 1, "ms": 4559}
+{"row": 13471, "ok": true, "out": {"causes": 1, "uncertainty": false, "equipment_id": true, "corrective_action": false}, "tries": 1, "ms": 4378}
+{"row": 217647, "ok": true, "out": {"causes": 2, "uncertainty": false, "equipment_id": false, "corrective_action": false}, "tries": 1, "ms": 4603}
+{"row": 73515, "ok": true, "out": {"causes": 1, "uncertainty": false, "equipment_id": false, "corrective_action": false}, "tries": 1, "ms": 4664}
+{"row": 28889, "ok": true, "out": {"causes": 2, "uncertainty": false, "equipment_id": false, "corrective_action": false}, "tries": 1, "ms": 4631}
+{"row": 122, "ok": true, "out": {"causes": 1, "uncertainty": false, "equipment_id": false, "corrective_action": false}, "tries": 1, "ms": 4620}

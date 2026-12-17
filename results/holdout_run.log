@@ -1,0 +1,26 @@
+[1s] hyper-parameters taken from training-fold selection (frozen)
+[6s] models fitted on all training origins; holdout scored
+[15s] H1, H2, H3, H5 and comparator tested
+[35s] H4 donor-text negative control
+[53s] A4 within-mine time-permutation control
+[139s] A2 specification curve
+{
+ "n_holdout": 5088,
+ "events": 188,
+ "base_rate": 0.036949685534591194,
+ "H1": {
+  "base": "B",
+  "model": "B+T",
+  "auprc_base": 0.1770213463770393,
+  "auprc_model": 0.17850842614278056,
+  "delta": 0.0014870797657412504,
+  "rel_lift": 0.008400567480567604,
+  "ci95": [
+   -0.010820921674586556,
+   0.01604939920383788
+  ],
+  "p_one_sided": 0.446,
+  "supported": false,
+  "practically_meaningful": false
+ }
+}

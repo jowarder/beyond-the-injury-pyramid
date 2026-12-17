@@ -1,0 +1,101 @@
+{
+ "n_common": 200,
+ "calls": {
+  "qwen3.8:27b": {
+   "attempted": 200,
+   "invalid_after_retries": 0
+  },
+  "gemma4:31b": {
+   "attempted": 200,
+   "invalid_after_retries": 0
+  },
+  "gpt-oss:20b": {
+   "attempted": 200,
+   "invalid_after_retries": 0
+  }
+ },
+ "prevalence": {
+  "qwen3.8:27b": {
+   "uncertainty": 0.045,
+   "equipment_id": 0.055,
+   "corrective_action": 0.01,
+   "causes_mean": 1.08
+  },
+  "gemma4:31b": {
+   "uncertainty": 0.03,
+   "equipment_id": 0.05,
+   "corrective_action": 0.01,
+   "causes_mean": 0.915
+  },
+  "gpt-oss:20b": {
+   "uncertainty": 0.06,
+   "equipment_id": 0.07,
+   "corrective_action": 0.065,
+   "causes_mean": 1.3
+  }
+ },
+ "pairs": {
+  "gemma4:31b": {
+   "uncertainty": {
+    "ac1": 0.973054900639946,
+    "kappa": 0.6542185338865837,
+    "agreement": 0.975
+   },
+   "equipment_id": {
+    "ac1": 0.9722380311211669,
+    "kappa": 0.7487437185929648,
+    "agreement": 0.975
+   },
+   "corrective_action": {
+    "ac1": 1.0,
+    "kappa": 1.0,
+    "agreement": 1.0
+   },
+   "causes": {
+    "weighted_kappa": 0.6500189178963299,
+    "agreement": 0.83
+   }
+  },
+  "gpt-oss:20b": {
+   "uncertainty": {
+    "ac1": 0.9833428186727002,
+    "kappa": 0.8493975903614458,
+    "agreement": 0.985
+   },
+   "equipment_id": {
+    "ac1": 0.9490265486725663,
+    "kappa": 0.6163682864450128,
+    "agreement": 0.955
+   },
+   "corrective_action": {
+    "ac1": 0.9407207814078814,
+    "kappa": 0.25373134328358204,
+    "agreement": 0.945
+   },
+   "causes": {
+    "weighted_kappa": 0.5412844036697246,
+    "agreement": 0.66
+   }
+  }
+ },
+ "fleiss_kappa": {
+  "uncertainty": 0.7285243358541776,
+  "equipment_id": 0.6662452591656137,
+  "corrective_action": 0.3340732519422858
+ },
+ "convergent_equipment": {
+  "qwen3.8:27b": {
+   "share_with_coded_model_no_if_flagged": 0.8181818181818182,
+   "share_with_coded_model_no_if_not": 0.24338624338624337
+  },
+  "gemma4:31b": {
+   "share_with_coded_model_no_if_flagged": 0.8,
+   "share_with_coded_model_no_if_not": 0.24736842105263157
+  },
+  "gpt-oss:20b": {
+   "share_with_coded_model_no_if_flagged": 0.5714285714285714,
+   "share_with_coded_model_no_if_not": 0.25268817204301075
+  }
+ }
+}
+SUB 0

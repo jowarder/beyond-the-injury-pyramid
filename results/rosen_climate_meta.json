@@ -1,0 +1,19 @@
+{
+ "toolkit_commit": "c456b801a48c23ff79bba2cdfd750afcf1bc51d4",
+ "items": 30,
+ "domains": [
+  "LSC",
+  "SC",
+  "ST",
+  "CSP",
+  "SEH",
+  "SI",
+  "SR"
+ ],
+ "k": 3,
+ "composite": "weighted_average",
+ "embedding": "sentence-transformers/all-MiniLM-L6-v2",
+ "sentiment": "vader compound",
+ "segments": "one per report (whole narrative)",
+ "reports": 258197
+}
