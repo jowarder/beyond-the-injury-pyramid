@@ -1,0 +1,21 @@
+file,role,bytes,sha256,source
+Accidents.zip,MSHA original download (8 Dec 2026),52450744,d1d249fde6f817225442728f73be340ff912fc2e914c35000f3020433b460c67,https://arlweb.msha.gov/OpenGovernmentData/DataSets/Accidents.zip
+ControllerOperatorHistory.zip,MSHA original download (8 Dec 2026),4516598,dd6aa55758fa9717819142cbf98ad99c804a0d82f9ba570dc5229d1808451be7,https://arlweb.msha.gov/OpenGovernmentData/DataSets/ControllerOperatorHistory.zip
+Inspections.zip,MSHA original download (8 Dec 2026),73984758,1e36b19eb3b494d30ee7e316d124057713ff9dbf1d0bab7c9492ea36b7a297ef,https://arlweb.msha.gov/OpenGovernmentData/DataSets/Inspections.zip
+Mines.zip,MSHA original download (8 Dec 2026),7325277,4d443654352642049a78da2ed32fbe5922080768d2fedb6eff0acf13ab948267,https://arlweb.msha.gov/OpenGovernmentData/DataSets/Mines.zip
+MinesProdQuarterly.zip,MSHA original download (8 Dec 2026),54393406,0addb28bfc4806ecc0513136b922116717cd7ce8f3b50c15a7ddbf4c58721c14,https://arlweb.msha.gov/OpenGovernmentData/DataSets/MinesProdQuarterly.zip
+OrdersIssued.zip,MSHA original download (8 Dec 2026),194104,e026a1a8c5586523da772c0ec2dbbb07c3c47bc8521ef8c4b737ef4a6627a5c8,https://arlweb.msha.gov/OpenGovernmentData/DataSets/OrdersIssued.zip
+Violations.zip,MSHA original download (8 Dec 2026),121335449,2fd01b186dd3804b9931adec92b2dffc09da1c917f27c0c6986a1ea5e4a1a51b,https://arlweb.msha.gov/OpenGovernmentData/DataSets/Violations.zip
+data/raw/accidents.parquet,training records (before 2024) from Accidents.zip,44387237,84457595b16d7960cea650ba1e58f21dbc6bf4d74d91b1cb2e52c331a1013b30,code/01_download_and_lock.py
+data/raw/controller_operator_history.parquet,from ControllerOperatorHistory.zip,6411193,d350f5321afbfdeba609926241043792f7068ba8599579e0e2ed5a2e1d9db9d5,code/01_download_and_lock.py
+data/raw/inspections.parquet,training records (before 2024) from Inspections.zip,33875220,668ffa203ba3820a963a808ea772922ad821f19dd7567d5e09f697e2a7d2002a,code/01_download_and_lock.py
+data/raw/mines.parquet,from Mines.zip,9139294,e7c1335e6d24081337a83871d44e0ec8eaacf055d8881d76bb40a7a3fc271a30,code/01_download_and_lock.py
+data/raw/mines_prod_quarterly.parquet,training records (before 2024) from MinesProdQuarterly.zip,25106678,b17c0e4ba9158219c9543841f8c823554f36ba14528c6caa40d1444c4107893a,code/01_download_and_lock.py
+data/raw/orders_107a.parquet,training records (before 2024) from OrdersIssued.zip,228392,aaf7cf132e34b7ded688e51ea09aa2298aed168c3a8d8273c643002eb4cbb761,code/01_download_and_lock.py
+data/raw/violations.parquet,training records (before 2024) from Violations.zip,109482064,818ad09aab48ded90e31195a150a6b99e2dd5ef768333215147b20b6e3a1e9b1,code/01_download_and_lock.py
+data/holdout_locked/accidents_holdout.parquet,records from 2024 on (locked until 8 Dec 2026 23:09 UTC),3000846,6b3e354f2c683b5a6a0c3e5df0d5176d41d48b67f480fc9256456a320bcd6217,code/01_download_and_lock.py
+data/holdout_locked/inspections_holdout.parquet,records from 2024 on,3320480,068159a49a0ca2107813dcaffc7181ddb7d5bb7e52329d7965a028750a0c390e,code/01_download_and_lock.py
+data/holdout_locked/mines_prod_quarterly_holdout.parquet,records from 2024 on,2684916,3b6ecb0cbbcf6782f0080cdc243f289ff69ebd271bd7be77cb2743e81dcf39a8,code/01_download_and_lock.py
+data/holdout_locked/orders_107a_holdout.parquet,records from 2024 on,37464,3feea2f9e9ab2618d7eac0502b49108e0784c0e5ad6e9c0e389944e4f2a5a836,code/01_download_and_lock.py
+data/holdout_locked/violations_holdout.parquet,records from 2024 on,9526389,c5821678b06a5e3613f7c673c0726bbff55dfd5eafc7e69b579044e88817c9ab,code/01_download_and_lock.py
+cross_domain/data/fra_85tf-25kj_2008_2026.csv,FRA Form 6180.54 download (17 Dec 2026); included in this package,21091637,35a22d6f01e376c4c6653a60bb11e0ec51a813673a39a6b9b858045326e0e242,https://data.transportation.gov (dataset 85tf-25kj)

@@ -1,0 +1,2 @@
+Holdout unlocked 2026-12-08T23:09:17 UTC, after tag stage2-frozen (manifest sha256 7756035a45890d11b455e3a7eeaf551d0a24cfa67bae73ef0c5e8bd60f2b0eb6).
+Unlocked by the analyst under the first author's instruction to finish within one hour. No OSF deposit (deviation 1).

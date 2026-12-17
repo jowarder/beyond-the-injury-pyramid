@@ -1,0 +1,161 @@
+timestamp_utc,actor,action,file,sha256,git_commit,note
+2026-12-08T21:28:14+00:00,script,download,data/_download_tmp/Accidents.zip,d1d249fde6f817225442728f73be340ff912fc2e914c35000f3020433b460c67,a6dcdf1,https://arlweb.msha.gov/OpenGovernmentData/DataSets/Accidents.zip
+2026-12-08T21:28:24+00:00,script,download,data/_download_tmp/Violations.zip,2fd01b186dd3804b9931adec92b2dffc09da1c917f27c0c6986a1ea5e4a1a51b,a6dcdf1,https://arlweb.msha.gov/OpenGovernmentData/DataSets/Violations.zip
+2026-12-08T21:28:53+00:00,script,download,data/_download_tmp/Inspections.zip,1e36b19eb3b494d30ee7e316d124057713ff9dbf1d0bab7c9492ea36b7a297ef,a6dcdf1,https://arlweb.msha.gov/OpenGovernmentData/DataSets/Inspections.zip
+2026-12-08T21:29:03+00:00,script,download,data/_download_tmp/MinesProdQuarterly.zip,0addb28bfc4806ecc0513136b922116717cd7ce8f3b50c15a7ddbf4c58721c14,a6dcdf1,https://arlweb.msha.gov/OpenGovernmentData/DataSets/MinesProdQuarterly.zip
+2026-12-08T21:29:10+00:00,script,download,data/_download_tmp/OrdersIssued.zip,e026a1a8c5586523da772c0ec2dbbb07c3c47bc8521ef8c4b737ef4a6627a5c8,a6dcdf1,https://arlweb.msha.gov/OpenGovernmentData/DataSets/OrdersIssued.zip
+2026-12-08T21:29:57+00:00,script,download,data/_download_tmp/ControllerOperatorHistory.zip,dd6aa55758fa9717819142cbf98ad99c804a0d82f9ba570dc5229d1808451be7,a6dcdf1,https://arlweb.msha.gov/OpenGovernmentData/DataSets/ControllerOperatorHistory.zip
+2026-12-08T21:29:59+00:00,script,download,data/_download_tmp/Mines.zip,4d443654352642049a78da2ed32fbe5922080768d2fedb6eff0acf13ab948267,a6dcdf1,https://arlweb.msha.gov/OpenGovernmentData/DataSets/Mines.zip
+2026-12-08T21:30:14+00:00,script,read,data/raw/mines_prod_quarterly.parquet,b17c0e4ba9158219c9543841f8c823554f36ba14528c6caa40d1444c4107893a,566ef84,02_build_panel
+2026-12-08T21:30:18+00:00,script,read,data/raw/accidents.parquet,84457595b16d7960cea650ba1e58f21dbc6bf4d74d91b1cb2e52c331a1013b30,566ef84,02_build_panel
+2026-12-08T21:30:22+00:00,script,read,data/raw/inspections.parquet,668ffa203ba3820a963a808ea772922ad821f19dd7567d5e09f697e2a7d2002a,566ef84,02_build_panel
+2026-12-08T21:30:34+00:00,script,read,data/raw/mines_prod_quarterly.parquet,b17c0e4ba9158219c9543841f8c823554f36ba14528c6caa40d1444c4107893a,566ef84,02_build_panel
+2026-12-08T21:30:37+00:00,script,read,data/raw/accidents.parquet,84457595b16d7960cea650ba1e58f21dbc6bf4d74d91b1cb2e52c331a1013b30,566ef84,02_build_panel
+2026-12-08T21:30:41+00:00,script,read,data/raw/inspections.parquet,668ffa203ba3820a963a808ea772922ad821f19dd7567d5e09f697e2a7d2002a,566ef84,02_build_panel
+2026-12-08T21:30:43+00:00,script,read,data/raw/violations.parquet,818ad09aab48ded90e31195a150a6b99e2dd5ef768333215147b20b6e3a1e9b1,566ef84,02_build_panel
+2026-12-08T21:30:46+00:00,script,read,data/raw/orders_107a.parquet,aaf7cf132e34b7ded688e51ea09aa2298aed168c3a8d8273c643002eb4cbb761,566ef84,02_build_panel
+2026-12-08T21:30:46+00:00,script,read,data/raw/controller_operator_history.parquet,d350f5321afbfdeba609926241043792f7068ba8599579e0e2ed5a2e1d9db9d5,566ef84,02_build_panel
+2026-12-08T21:30:52+00:00,script,read,data/raw/mines.parquet,e7c1335e6d24081337a83871d44e0ec8eaacf055d8881d76bb40a7a3fc271a30,566ef84,02_build_panel
+2026-12-08T21:31:04+00:00,script,read,data/processed/narratives_eligible.parquet,7b3a76fd4574aa7d94a004e21eeb1bc348a721de8631ebd53633a7288bcd1d2a,566ef84,03_rule_primitives
+2026-12-08T21:32:49+00:00,script,read,data/processed/narratives_eligible.parquet,7b3a76fd4574aa7d94a004e21eeb1bc348a721de8631ebd53633a7288bcd1d2a,3b296c8,04_llm_extract qwen3.8:27b
+2026-12-08T21:35:43+00:00,script,read,data/processed/narratives_eligible.parquet,7b3a76fd4574aa7d94a004e21eeb1bc348a721de8631ebd53633a7288bcd1d2a,3b296c8,04_llm_extract gemma4:31b
+2026-12-08T21:51:08+00:00,script,read,data/processed/narratives_eligible.parquet,7b3a76fd4574aa7d94a004e21eeb1bc348a721de8631ebd53633a7288bcd1d2a,3b296c8,03_rule_primitives
+2026-12-08T21:59:16+00:00,script,read,data/processed/narratives_eligible.parquet,7b3a76fd4574aa7d94a004e21eeb1bc348a721de8631ebd53633a7288bcd1d2a,3b296c8,06_text_window_features
+2026-12-08T21:59:16+00:00,script,read,data/processed/doc_rules.parquet,d8ed95ac522741534657e0938ac21d378c46231d7b83c287b68a9404379d8288,3b296c8,06_text_window_features
+2026-12-08T21:59:16+00:00,script,read,data/processed/panel.parquet,c1a4a811cf1e8bd5c4032e66bc07913c3e1e7fe22af80d31a9e3c9f199851a71,3b296c8,06_text_window_features
+2026-12-08T21:59:16+00:00,script,read,data/processed/narratives_eligible.parquet,7b3a76fd4574aa7d94a004e21eeb1bc348a721de8631ebd53633a7288bcd1d2a,3b296c8,04_llm_extract qwen3.8:27b
+2026-12-08T21:59:17+00:00,script,read,data/processed/doc_minhash.npy,790adcbb7ff3ccf61cf8d96ef699803ebc87e523eb31a6ed7b861923cd571e04,3b296c8,06_text_window_features
+2026-12-08T22:01:20+00:00,script,read,data/processed/narratives_eligible.parquet,7b3a76fd4574aa7d94a004e21eeb1bc348a721de8631ebd53633a7288bcd1d2a,3b296c8,04_llm_extract qwen4:35b-a3b
+2026-12-08T22:03:23+00:00,script,read,data/processed/narratives_eligible.parquet,7b3a76fd4574aa7d94a004e21eeb1bc348a721de8631ebd53633a7288bcd1d2a,3b296c8,04_llm_extract gemma4:31b
+2026-12-08T22:05:26+00:00,script,read,data/processed/narratives_eligible.parquet,7b3a76fd4574aa7d94a004e21eeb1bc348a721de8631ebd53633a7288bcd1d2a,3b296c8,04_llm_extract gpt-oss:20b
+2026-12-08T22:08:17+00:00,script,read,data/processed/narratives_eligible.parquet,7b3a76fd4574aa7d94a004e21eeb1bc348a721de8631ebd53633a7288bcd1d2a,3b296c8,04_llm_extract qwen3.8:27b
+2026-12-08T22:09:27+00:00,script,read,data/processed/narratives_eligible.parquet,7b3a76fd4574aa7d94a004e21eeb1bc348a721de8631ebd53633a7288bcd1d2a,3b296c8,04_llm_extract qwen4:35b-a3b
+2026-12-08T22:10:33+00:00,script,read,data/processed/narratives_eligible.parquet,7b3a76fd4574aa7d94a004e21eeb1bc348a721de8631ebd53633a7288bcd1d2a,3b296c8,04_llm_extract gemma4:31b
+2026-12-08T22:11:48+00:00,script,read,data/processed/narratives_eligible.parquet,7b3a76fd4574aa7d94a004e21eeb1bc348a721de8631ebd53633a7288bcd1d2a,3b296c8,04_llm_extract gpt-oss:20b
+2026-12-08T22:17:01+00:00,script,read,data/processed/narratives_eligible.parquet,7b3a76fd4574aa7d94a004e21eeb1bc348a721de8631ebd53633a7288bcd1d2a,3b296c8,04_llm_extract qwen3.8:27b
+2026-12-08T22:18:32+00:00,script,read,data/processed/doc_rules.parquet,d8ed95ac522741534657e0938ac21d378c46231d7b83c287b68a9404379d8288,8760ab4,08_pilot_sanity
+2026-12-08T22:18:32+00:00,script,read,data/processed/panel.parquet,c1a4a811cf1e8bd5c4032e66bc07913c3e1e7fe22af80d31a9e3c9f199851a71,8760ab4,08_pilot_sanity
+2026-12-08T22:18:32+00:00,script,read,data/processed/text_R.parquet,3f9b24f245b4429ade375623fbcdeb790917d06f2ac472e7b4a2e8e2c1c3a4d6,8760ab4,08_pilot_sanity
+2026-12-08T22:18:37+00:00,script,read,data/processed/doc_rules.parquet,d8ed95ac522741534657e0938ac21d378c46231d7b83c287b68a9404379d8288,8760ab4,08_pilot_sanity
+2026-12-08T22:18:37+00:00,script,read,data/processed/panel.parquet,c1a4a811cf1e8bd5c4032e66bc07913c3e1e7fe22af80d31a9e3c9f199851a71,8760ab4,08_pilot_sanity
+2026-12-08T22:18:37+00:00,script,read,data/processed/text_R.parquet,3f9b24f245b4429ade375623fbcdeb790917d06f2ac472e7b4a2e8e2c1c3a4d6,8760ab4,08_pilot_sanity
+2026-12-08T22:18:43+00:00,script,read,data/processed/doc_rules.parquet,d8ed95ac522741534657e0938ac21d378c46231d7b83c287b68a9404379d8288,8760ab4,08_pilot_sanity
+2026-12-08T22:18:43+00:00,script,read,data/processed/panel.parquet,c1a4a811cf1e8bd5c4032e66bc07913c3e1e7fe22af80d31a9e3c9f199851a71,8760ab4,08_pilot_sanity
+2026-12-08T22:18:44+00:00,script,read,data/processed/text_R.parquet,3f9b24f245b4429ade375623fbcdeb790917d06f2ac472e7b4a2e8e2c1c3a4d6,8760ab4,08_pilot_sanity
+2026-12-08T22:19:03+00:00,script,read,data/processed/doc_rules.parquet,d8ed95ac522741534657e0938ac21d378c46231d7b83c287b68a9404379d8288,8760ab4,debug
+2026-12-08T22:19:03+00:00,script,read,data/processed/text_R.parquet,3f9b24f245b4429ade375623fbcdeb790917d06f2ac472e7b4a2e8e2c1c3a4d6,8760ab4,debug
+2026-12-08T22:19:09+00:00,script,read,data/processed/doc_rules.parquet,d8ed95ac522741534657e0938ac21d378c46231d7b83c287b68a9404379d8288,8760ab4,08_pilot_sanity
+2026-12-08T22:19:09+00:00,script,read,data/processed/panel.parquet,c1a4a811cf1e8bd5c4032e66bc07913c3e1e7fe22af80d31a9e3c9f199851a71,8760ab4,08_pilot_sanity
+2026-12-08T22:19:09+00:00,script,read,data/processed/text_R.parquet,3f9b24f245b4429ade375623fbcdeb790917d06f2ac472e7b4a2e8e2c1c3a4d6,8760ab4,08_pilot_sanity
+2026-12-08T22:20:00+00:00,script,read,data/processed/doc_rules.parquet,d8ed95ac522741534657e0938ac21d378c46231d7b83c287b68a9404379d8288,8760ab4,08_pilot_sanity
+2026-12-08T22:20:00+00:00,script,read,data/processed/panel.parquet,c1a4a811cf1e8bd5c4032e66bc07913c3e1e7fe22af80d31a9e3c9f199851a71,8760ab4,08_pilot_sanity
+2026-12-08T22:20:01+00:00,script,read,data/processed/text_R.parquet,3f9b24f245b4429ade375623fbcdeb790917d06f2ac472e7b4a2e8e2c1c3a4d6,8760ab4,08_pilot_sanity
+2026-12-08T22:20:25+00:00,script,read,data/raw/mines_prod_quarterly.parquet,b17c0e4ba9158219c9543841f8c823554f36ba14528c6caa40d1444c4107893a,8760ab4,02_build_panel
+2026-12-08T22:20:29+00:00,script,read,data/raw/accidents.parquet,84457595b16d7960cea650ba1e58f21dbc6bf4d74d91b1cb2e52c331a1013b30,8760ab4,02_build_panel
+2026-12-08T22:20:32+00:00,script,read,data/raw/inspections.parquet,668ffa203ba3820a963a808ea772922ad821f19dd7567d5e09f697e2a7d2002a,8760ab4,02_build_panel
+2026-12-08T22:20:34+00:00,script,read,data/raw/violations.parquet,818ad09aab48ded90e31195a150a6b99e2dd5ef768333215147b20b6e3a1e9b1,8760ab4,02_build_panel
+2026-12-08T22:20:39+00:00,script,read,data/raw/orders_107a.parquet,aaf7cf132e34b7ded688e51ea09aa2298aed168c3a8d8273c643002eb4cbb761,8760ab4,02_build_panel
+2026-12-08T22:20:39+00:00,script,read,data/raw/controller_operator_history.parquet,d350f5321afbfdeba609926241043792f7068ba8599579e0e2ed5a2e1d9db9d5,8760ab4,02_build_panel
+2026-12-08T22:20:46+00:00,script,read,data/raw/mines.parquet,e7c1335e6d24081337a83871d44e0ec8eaacf055d8881d76bb40a7a3fc271a30,8760ab4,02_build_panel
+2026-12-08T22:20:58+00:00,script,read,data/processed/panel.parquet,cd2f9aeeef15a2f573630f5a4a6bec4e22866bccf1ec7ba72c98a0f4f2bf43fa,8760ab4,07_model
+2026-12-08T22:20:58+00:00,script,read,data/processed/text_R.parquet,3f9b24f245b4429ade375623fbcdeb790917d06f2ac472e7b4a2e8e2c1c3a4d6,8760ab4,07_model
+2026-12-08T22:21:03+00:00,script,read,data/processed/doc_rules.parquet,d8ed95ac522741534657e0938ac21d378c46231d7b83c287b68a9404379d8288,8760ab4,08_pilot_sanity
+2026-12-08T22:21:03+00:00,script,read,data/processed/panel.parquet,cd2f9aeeef15a2f573630f5a4a6bec4e22866bccf1ec7ba72c98a0f4f2bf43fa,8760ab4,08_pilot_sanity
+2026-12-08T22:21:03+00:00,script,read,data/processed/text_R.parquet,3f9b24f245b4429ade375623fbcdeb790917d06f2ac472e7b4a2e8e2c1c3a4d6,8760ab4,08_pilot_sanity
+2026-12-08T22:23:01+00:00,script,read,data/processed/narratives_eligible.parquet,7b3a76fd4574aa7d94a004e21eeb1bc348a721de8631ebd53633a7288bcd1d2a,1aa4ba1,05_embeddings BAAI/bge-large-en-v1.5
+2026-12-08T22:37:02+00:00,script,read,data/processed/narratives_eligible.parquet,7b3a76fd4574aa7d94a004e21eeb1bc348a721de8631ebd53633a7288bcd1d2a,2aeb2d5,05c_rosen_climate
+2026-12-08T22:37:02+00:00,script,read,data/processed/panel.parquet,cd2f9aeeef15a2f573630f5a4a6bec4e22866bccf1ec7ba72c98a0f4f2bf43fa,2aeb2d5,05c_rosen_climate
+2026-12-08T22:37:19+00:00,script,read,data/processed/narratives_eligible.parquet,7b3a76fd4574aa7d94a004e21eeb1bc348a721de8631ebd53633a7288bcd1d2a,2aeb2d5,09_validation_sets
+2026-12-08T22:45:14+00:00,script,read,data/processed/narratives_eligible.parquet,7b3a76fd4574aa7d94a004e21eeb1bc348a721de8631ebd53633a7288bcd1d2a,dae2070,04_llm_extract qwen3.8:27b
+2026-12-08T22:45:21+00:00,script,read,data/processed/narratives_eligible.parquet,7b3a76fd4574aa7d94a004e21eeb1bc348a721de8631ebd53633a7288bcd1d2a,dae2070,05_embeddings sentence-transformers/all-MiniLM-L6-v2
+2026-12-08T22:45:21+00:00,script,read,data/processed/narratives_eligible.parquet,7b3a76fd4574aa7d94a004e21eeb1bc348a721de8631ebd53633a7288bcd1d2a,dae2070,05c_rosen_climate
+2026-12-08T22:45:22+00:00,script,read,data/processed/panel.parquet,cd2f9aeeef15a2f573630f5a4a6bec4e22866bccf1ec7ba72c98a0f4f2bf43fa,dae2070,05c_rosen_climate
+2026-12-08T22:55:21+00:00,script,read,data/processed/narratives_eligible.parquet,7b3a76fd4574aa7d94a004e21eeb1bc348a721de8631ebd53633a7288bcd1d2a,8d2a372,04_llm_extract gemma4:31b
+2026-12-08T22:58:38+00:00,script,read,data/processed/narratives_eligible.parquet,7b3a76fd4574aa7d94a004e21eeb1bc348a721de8631ebd53633a7288bcd1d2a,8d2a372,06b
+2026-12-08T22:58:39+00:00,script,read,data/processed/panel.parquet,cd2f9aeeef15a2f573630f5a4a6bec4e22866bccf1ec7ba72c98a0f4f2bf43fa,8d2a372,06b
+2026-12-08T22:58:39+00:00,script,read,data/processed/emb_minilm.npy,217845fbedc12eb59e41240b1f8d5b0dd23bf5ae06b88f63be91c5328f4200ca,8d2a372,06b
+2026-12-08T22:58:47+00:00,script,read,data/processed/narratives_eligible.parquet,7b3a76fd4574aa7d94a004e21eeb1bc348a721de8631ebd53633a7288bcd1d2a,8d2a372,05c_rosen_climate
+2026-12-08T22:58:47+00:00,script,read,data/processed/panel.parquet,cd2f9aeeef15a2f573630f5a4a6bec4e22866bccf1ec7ba72c98a0f4f2bf43fa,8d2a372,05c_rosen_climate
+2026-12-08T22:58:48+00:00,script,read,data/processed/emb_minilm.npy,217845fbedc12eb59e41240b1f8d5b0dd23bf5ae06b88f63be91c5328f4200ca,8d2a372,05c_rosen_climate
+2026-12-08T23:01:12+00:00,script,read,data/processed/panel.parquet,cd2f9aeeef15a2f573630f5a4a6bec4e22866bccf1ec7ba72c98a0f4f2bf43fa,8d2a372,10_analysis
+2026-12-08T23:01:12+00:00,script,read,data/processed/text_R.parquet,3f9b24f245b4429ade375623fbcdeb790917d06f2ac472e7b4a2e8e2c1c3a4d6,8d2a372,10_analysis
+2026-12-08T23:01:12+00:00,script,read,data/processed/text_E_minilm.parquet,a76e6b117425b056a75dfcc8541ee99a69a16cb06b902d2da7d40785b6ea1e83,8d2a372,10_analysis
+2026-12-08T23:01:12+00:00,script,read,data/processed/text_C.parquet,5bd4b5307b7253a8c5d79e6b407127837cd1b63a5579cb3ffc7486eb28cfec05,8d2a372,10_analysis
+2026-12-08T23:06:08+00:00,script,read,data/processed/narratives_eligible.parquet,7b3a76fd4574aa7d94a004e21eeb1bc348a721de8631ebd53633a7288bcd1d2a,8d2a372,04_llm_extract gpt-oss:20b
+2026-12-08T23:09:25+00:00,script,read,data/raw/mines_prod_quarterly.parquet,b17c0e4ba9158219c9543841f8c823554f36ba14528c6caa40d1444c4107893a,edc3984,02_build_panel
+2026-12-08T23:09:26+00:00,script,read,data/holdout_locked/mines_prod_quarterly_holdout.parquet,3b6ecb0cbbcf6782f0080cdc243f289ff69ebd271bd7be77cb2743e81dcf39a8,edc3984,02_build_panel holdout
+2026-12-08T23:09:31+00:00,script,read,data/raw/accidents.parquet,84457595b16d7960cea650ba1e58f21dbc6bf4d74d91b1cb2e52c331a1013b30,edc3984,02_build_panel
+2026-12-08T23:09:31+00:00,script,read,data/holdout_locked/accidents_holdout.parquet,6b3e354f2c683b5a6a0c3e5df0d5176d41d48b67f480fc9256456a320bcd6217,edc3984,02_build_panel holdout
+2026-12-08T23:09:36+00:00,script,read,data/raw/inspections.parquet,668ffa203ba3820a963a808ea772922ad821f19dd7567d5e09f697e2a7d2002a,edc3984,02_build_panel
+2026-12-08T23:09:37+00:00,script,read,data/holdout_locked/inspections_holdout.parquet,068159a49a0ca2107813dcaffc7181ddb7d5bb7e52329d7965a028750a0c390e,edc3984,02_build_panel holdout
+2026-12-08T23:09:39+00:00,script,read,data/raw/violations.parquet,818ad09aab48ded90e31195a150a6b99e2dd5ef768333215147b20b6e3a1e9b1,edc3984,02_build_panel
+2026-12-08T23:09:40+00:00,script,read,data/holdout_locked/violations_holdout.parquet,c5821678b06a5e3613f7c673c0726bbff55dfd5eafc7e69b579044e88817c9ab,edc3984,02_build_panel holdout
+2026-12-08T23:09:46+00:00,script,read,data/raw/orders_107a.parquet,aaf7cf132e34b7ded688e51ea09aa2298aed168c3a8d8273c643002eb4cbb761,edc3984,02_build_panel
+2026-12-08T23:09:46+00:00,script,read,data/holdout_locked/orders_107a_holdout.parquet,3feea2f9e9ab2618d7eac0502b49108e0784c0e5ad6e9c0e389944e4f2a5a836,edc3984,02_build_panel holdout
+2026-12-08T23:09:47+00:00,script,read,data/raw/controller_operator_history.parquet,d350f5321afbfdeba609926241043792f7068ba8599579e0e2ed5a2e1d9db9d5,edc3984,02_build_panel
+2026-12-08T23:09:54+00:00,script,read,data/raw/mines.parquet,e7c1335e6d24081337a83871d44e0ec8eaacf055d8881d76bb40a7a3fc271a30,edc3984,02_build_panel
+2026-12-08T23:09:59+00:00,script,read,data/processed/narratives_train_frozen.parquet,7b3a76fd4574aa7d94a004e21eeb1bc348a721de8631ebd53633a7288bcd1d2a,edc3984,11_holdout_features
+2026-12-08T23:09:59+00:00,script,read,data/processed/narratives_eligible.parquet,c035f2f6e800b99c2ae5abadde15e36141660c747c6dfd1dde0c4c087e4b670f,edc3984,11_holdout_features
+2026-12-08T23:11:15+00:00,script,read,data/processed/doc_rules.parquet,d8ed95ac522741534657e0938ac21d378c46231d7b83c287b68a9404379d8288,edc3984,11
+2026-12-08T23:12:22+00:00,script,read,data/processed/narratives_eligible.parquet,c035f2f6e800b99c2ae5abadde15e36141660c747c6dfd1dde0c4c087e4b670f,edc3984,06_text_window_features
+2026-12-08T23:12:22+00:00,script,read,data/processed/doc_rules.parquet,fda0d3d8516a7b2dc364048503c3a0593f52b8d621cb7a5f43dce446530387b2,edc3984,06_text_window_features
+2026-12-08T23:12:22+00:00,script,read,data/processed/panel.parquet,64e3286dcb21207104aaee3e2fe8907e07042131358c55802d4cd139f3cf1211,edc3984,06_text_window_features
+2026-12-08T23:12:22+00:00,script,read,data/processed/doc_minhash.npy,33ef41e565235928be33229e4fe21bc28d78be90b26476063d005db6f682c716,edc3984,06_text_window_features
+2026-12-08T23:13:33+00:00,script,read,data/processed/narratives_eligible.parquet,c035f2f6e800b99c2ae5abadde15e36141660c747c6dfd1dde0c4c087e4b670f,edc3984,06b
+2026-12-08T23:13:33+00:00,script,read,data/processed/panel.parquet,64e3286dcb21207104aaee3e2fe8907e07042131358c55802d4cd139f3cf1211,edc3984,06b
+2026-12-08T23:13:34+00:00,script,read,data/processed/emb_minilm.npy,57b6310dd6a659eef4b52b73d52822b5a863118699f4877622494c96fbebd47c,edc3984,06b
+2026-12-08T23:15:01+00:00,script,read,data/processed/narratives_eligible.parquet,c035f2f6e800b99c2ae5abadde15e36141660c747c6dfd1dde0c4c087e4b670f,edc3984,05c_rosen_climate
+2026-12-08T23:15:01+00:00,script,read,data/processed/panel.parquet,64e3286dcb21207104aaee3e2fe8907e07042131358c55802d4cd139f3cf1211,edc3984,05c_rosen_climate
+2026-12-08T23:15:01+00:00,script,read,data/processed/emb_minilm.npy,57b6310dd6a659eef4b52b73d52822b5a863118699f4877622494c96fbebd47c,edc3984,05c_rosen_climate
+2026-12-08T23:15:27+00:00,script,read,data/processed/narratives_eligible.parquet,c035f2f6e800b99c2ae5abadde15e36141660c747c6dfd1dde0c4c087e4b670f,edc3984,13_llm_substudy
+2026-12-08T23:15:27+00:00,script,read,data/processed/panel.parquet,64e3286dcb21207104aaee3e2fe8907e07042131358c55802d4cd139f3cf1211,edc3984,10_analysis
+2026-12-08T23:15:27+00:00,script,read,data/processed/text_R.parquet,1035795b9a8f77cfd8b6347cdd65436a2fabddd511fe84fb4fa3971705814ce1,edc3984,10_analysis
+2026-12-08T23:15:27+00:00,script,read,data/processed/text_E_minilm.parquet,045575baf77c2dfdbd506181122bd5e7ea131098204978e0ac6a1dcb2cb8e2ea,edc3984,10_analysis
+2026-12-08T23:15:27+00:00,script,read,data/processed/text_C.parquet,c94a0fd27b7609dae1760a5ffa5c8e5a20bcaf87e9a51d0eb85beedda86a9d0c,edc3984,10_analysis
+2026-12-08T23:25:56+00:00,script,read,data/processed/panel.parquet,64e3286dcb21207104aaee3e2fe8907e07042131358c55802d4cd139f3cf1211,edc3984,10_analysis
+2026-12-08T23:25:56+00:00,script,read,data/processed/text_R.parquet,1035795b9a8f77cfd8b6347cdd65436a2fabddd511fe84fb4fa3971705814ce1,edc3984,10_analysis
+2026-12-08T23:25:56+00:00,script,read,data/processed/text_E_minilm.parquet,045575baf77c2dfdbd506181122bd5e7ea131098204978e0ac6a1dcb2cb8e2ea,edc3984,10_analysis
+2026-12-08T23:25:56+00:00,script,read,data/processed/text_C.parquet,c94a0fd27b7609dae1760a5ffa5c8e5a20bcaf87e9a51d0eb85beedda86a9d0c,edc3984,10_analysis
+2026-12-08T23:33:51+00:00,script,read,data/raw/mines_prod_quarterly.parquet,b17c0e4ba9158219c9543841f8c823554f36ba14528c6caa40d1444c4107893a,585d294,02_build_panel
+2026-12-08T23:33:51+00:00,script,read,data/holdout_locked/mines_prod_quarterly_holdout.parquet,3b6ecb0cbbcf6782f0080cdc243f289ff69ebd271bd7be77cb2743e81dcf39a8,585d294,02_build_panel holdout
+2026-12-08T23:33:55+00:00,script,read,data/raw/accidents.parquet,84457595b16d7960cea650ba1e58f21dbc6bf4d74d91b1cb2e52c331a1013b30,585d294,02_build_panel
+2026-12-08T23:33:55+00:00,script,read,data/holdout_locked/accidents_holdout.parquet,6b3e354f2c683b5a6a0c3e5df0d5176d41d48b67f480fc9256456a320bcd6217,585d294,02_build_panel holdout
+2026-12-08T23:33:59+00:00,script,read,data/raw/inspections.parquet,668ffa203ba3820a963a808ea772922ad821f19dd7567d5e09f697e2a7d2002a,585d294,02_build_panel
+2026-12-08T23:33:59+00:00,script,read,data/holdout_locked/inspections_holdout.parquet,068159a49a0ca2107813dcaffc7181ddb7d5bb7e52329d7965a028750a0c390e,585d294,02_build_panel holdout
+2026-12-08T23:34:00+00:00,script,read,data/raw/violations.parquet,818ad09aab48ded90e31195a150a6b99e2dd5ef768333215147b20b6e3a1e9b1,585d294,02_build_panel
+2026-12-08T23:34:00+00:00,script,read,data/holdout_locked/violations_holdout.parquet,c5821678b06a5e3613f7c673c0726bbff55dfd5eafc7e69b579044e88817c9ab,585d294,02_build_panel holdout
+2026-12-08T23:34:05+00:00,script,read,data/raw/orders_107a.parquet,aaf7cf132e34b7ded688e51ea09aa2298aed168c3a8d8273c643002eb4cbb761,585d294,02_build_panel
+2026-12-08T23:34:05+00:00,script,read,data/holdout_locked/orders_107a_holdout.parquet,3feea2f9e9ab2618d7eac0502b49108e0784c0e5ad6e9c0e389944e4f2a5a836,585d294,02_build_panel holdout
+2026-12-08T23:34:05+00:00,script,read,data/raw/controller_operator_history.parquet,d350f5321afbfdeba609926241043792f7068ba8599579e0e2ed5a2e1d9db9d5,585d294,02_build_panel
+2026-12-08T23:34:12+00:00,script,read,data/raw/mines.parquet,e7c1335e6d24081337a83871d44e0ec8eaacf055d8881d76bb40a7a3fc271a30,585d294,02_build_panel
+2026-12-08T23:35:13+00:00,script,read,data/processed/panel.parquet,16fe4f97302ade4f51189903f71fb98d18027efebe6ab1c98b32ea1f6d04c605,585d294,10_analysis
+2026-12-08T23:35:13+00:00,script,read,data/processed/text_R.parquet,1035795b9a8f77cfd8b6347cdd65436a2fabddd511fe84fb4fa3971705814ce1,585d294,10_analysis
+2026-12-08T23:35:13+00:00,script,read,data/processed/text_E_minilm.parquet,045575baf77c2dfdbd506181122bd5e7ea131098204978e0ac6a1dcb2cb8e2ea,585d294,10_analysis
+2026-12-08T23:35:13+00:00,script,read,data/processed/text_C.parquet,c94a0fd27b7609dae1760a5ffa5c8e5a20bcaf87e9a51d0eb85beedda86a9d0c,585d294,10_analysis
+2026-12-08T23:41:09+00:00,script,read,data/processed/panel.parquet,16fe4f97302ade4f51189903f71fb98d18027efebe6ab1c98b32ea1f6d04c605,585d294,10_analysis
+2026-12-08T23:41:09+00:00,script,read,data/processed/text_R.parquet,1035795b9a8f77cfd8b6347cdd65436a2fabddd511fe84fb4fa3971705814ce1,585d294,10_analysis
+2026-12-08T23:41:09+00:00,script,read,data/processed/text_E_minilm.parquet,045575baf77c2dfdbd506181122bd5e7ea131098204978e0ac6a1dcb2cb8e2ea,585d294,10_analysis
+2026-12-08T23:41:09+00:00,script,read,data/processed/text_C.parquet,c94a0fd27b7609dae1760a5ffa5c8e5a20bcaf87e9a51d0eb85beedda86a9d0c,585d294,10_analysis
+2026-12-08T23:42:45+00:00,script,read,data/processed/panel.parquet,16fe4f97302ade4f51189903f71fb98d18027efebe6ab1c98b32ea1f6d04c605,585d294,10_analysis
+2026-12-08T23:42:45+00:00,script,read,data/processed/text_R.parquet,1035795b9a8f77cfd8b6347cdd65436a2fabddd511fe84fb4fa3971705814ce1,585d294,10_analysis
+2026-12-08T23:42:45+00:00,script,read,data/processed/text_E_minilm.parquet,045575baf77c2dfdbd506181122bd5e7ea131098204978e0ac6a1dcb2cb8e2ea,585d294,10_analysis
+2026-12-08T23:42:45+00:00,script,read,data/processed/text_C.parquet,c94a0fd27b7609dae1760a5ffa5c8e5a20bcaf87e9a51d0eb85beedda86a9d0c,585d294,10_analysis
+2026-12-08T23:49:05+00:00,script,read,data/processed/panel.parquet,16fe4f97302ade4f51189903f71fb98d18027efebe6ab1c98b32ea1f6d04c605,585d294,10_analysis
+2026-12-08T23:49:05+00:00,script,read,data/processed/text_R.parquet,1035795b9a8f77cfd8b6347cdd65436a2fabddd511fe84fb4fa3971705814ce1,585d294,10_analysis
+2026-12-08T23:49:05+00:00,script,read,data/processed/text_E_minilm.parquet,045575baf77c2dfdbd506181122bd5e7ea131098204978e0ac6a1dcb2cb8e2ea,585d294,10_analysis
+2026-12-08T23:49:05+00:00,script,read,data/processed/text_C.parquet,c94a0fd27b7609dae1760a5ffa5c8e5a20bcaf87e9a51d0eb85beedda86a9d0c,585d294,10_analysis
+2026-12-09T00:09:10+00:00,script,read,data/processed/panel.parquet,16fe4f97302ade4f51189903f71fb98d18027efebe6ab1c98b32ea1f6d04c605,a80a498,20_study2
+2026-12-09T00:13:53+00:00,script,read,data/processed/panel.parquet,16fe4f97302ade4f51189903f71fb98d18027efebe6ab1c98b32ea1f6d04c605,a80a498,20_study2
+2026-12-09T00:16:25+00:00,script,read,data/processed/panel.parquet,16fe4f97302ade4f51189903f71fb98d18027efebe6ab1c98b32ea1f6d04c605,5fa7a26,20_study2
+2026-12-09T00:24:14+00:00,script,read,data/processed/panel.parquet,16fe4f97302ade4f51189903f71fb98d18027efebe6ab1c98b32ea1f6d04c605,9b3fa40,21_study3
+2026-12-09T00:26:25+00:00,script,read,data/processed/panel.parquet,16fe4f97302ade4f51189903f71fb98d18027efebe6ab1c98b32ea1f6d04c605,19d1cc3,21_study3
+2026-12-09T00:55:43+00:00,script,read,data/processed/panel.parquet,16fe4f97302ade4f51189903f71fb98d18027efebe6ab1c98b32ea1f6d04c605,f9937ef,21_study3
+2026-12-09T00:55:44+00:00,script,read,data/raw/violations.parquet,818ad09aab48ded90e31195a150a6b99e2dd5ef768333215147b20b6e3a1e9b1,f9937ef,23_study4
+2026-12-09T00:55:44+00:00,script,read,data/holdout_locked/violations_holdout.parquet,c5821678b06a5e3613f7c673c0726bbff55dfd5eafc7e69b579044e88817c9ab,f9937ef,23_study4
+2026-12-09T00:59:36+00:00,script,read,data/processed/panel.parquet,16fe4f97302ade4f51189903f71fb98d18027efebe6ab1c98b32ea1f6d04c605,f9937ef,21_study3
+2026-12-09T01:01:00+00:00,script,read,data/processed/panel.parquet,16fe4f97302ade4f51189903f71fb98d18027efebe6ab1c98b32ea1f6d04c605,f9937ef,21_study3
+2026-12-09T01:01:01+00:00,script,read,data/raw/violations.parquet,818ad09aab48ded90e31195a150a6b99e2dd5ef768333215147b20b6e3a1e9b1,f9937ef,23_study4
+2026-12-09T01:01:01+00:00,script,read,data/holdout_locked/violations_holdout.parquet,c5821678b06a5e3613f7c673c0726bbff55dfd5eafc7e69b579044e88817c9ab,f9937ef,23_study4
+2026-12-09T01:03:11+00:00,script,read,data/processed/panel.parquet,16fe4f97302ade4f51189903f71fb98d18027efebe6ab1c98b32ea1f6d04c605,19370cc,21_study3
+2026-12-09T01:03:13+00:00,script,read,data/raw/violations.parquet,818ad09aab48ded90e31195a150a6b99e2dd5ef768333215147b20b6e3a1e9b1,19370cc,23_study4
+2026-12-09T01:03:13+00:00,script,read,data/holdout_locked/violations_holdout.parquet,c5821678b06a5e3613f7c673c0726bbff55dfd5eafc7e69b579044e88817c9ab,19370cc,23_study4

@@ -1,0 +1,8 @@
+file,sha256,bytes,downloaded_utc,source_url
+Accidents.zip,d1d249fde6f817225442728f73be340ff912fc2e914c35000f3020433b460c67,52450744,2026-12-08T21:28:14+00:00,https://arlweb.msha.gov/OpenGovernmentData/DataSets/Accidents.zip
+Violations.zip,2fd01b186dd3804b9931adec92b2dffc09da1c917f27c0c6986a1ea5e4a1a51b,121335449,2026-12-08T21:28:24+00:00,https://arlweb.msha.gov/OpenGovernmentData/DataSets/Violations.zip
+Inspections.zip,1e36b19eb3b494d30ee7e316d124057713ff9dbf1d0bab7c9492ea36b7a297ef,73984758,2026-12-08T21:28:53+00:00,https://arlweb.msha.gov/OpenGovernmentData/DataSets/Inspections.zip
+MinesProdQuarterly.zip,0addb28bfc4806ecc0513136b922116717cd7ce8f3b50c15a7ddbf4c58721c14,54393406,2026-12-08T21:29:03+00:00,https://arlweb.msha.gov/OpenGovernmentData/DataSets/MinesProdQuarterly.zip
+OrdersIssued.zip,e026a1a8c5586523da772c0ec2dbbb07c3c47bc8521ef8c4b737ef4a6627a5c8,194104,2026-12-08T21:29:10+00:00,https://arlweb.msha.gov/OpenGovernmentData/DataSets/OrdersIssued.zip
+ControllerOperatorHistory.zip,dd6aa55758fa9717819142cbf98ad99c804a0d82f9ba570dc5229d1808451be7,4516598,2026-12-08T21:29:57+00:00,https://arlweb.msha.gov/OpenGovernmentData/DataSets/ControllerOperatorHistory.zip
+Mines.zip,4d443654352642049a78da2ed32fbe5922080768d2fedb6eff0acf13ab948267,7325277,2026-12-08T21:29:59+00:00,https://arlweb.msha.gov/OpenGovernmentData/DataSets/Mines.zip
