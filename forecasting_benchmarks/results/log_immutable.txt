@@ -1,0 +1,16 @@
+[3s] FULL start excess
+[7s] FULL excess done
+[17s] FULL logit done
+[22s] FULL lgb done
+[147s] FULL boot done {'Random': 0.0087, 'Hours worked': 0.1037, 'Minor-injury count': 0.1072, 'Exposure-adjusted excess': 0.0081, 'Prior serious injuries': 0.0227, 'Logistic, 6 count terms': 0.1171, 'Logistic, full B': 0.11, 'LightGBM B': 0.1079}
+[147s] ALL start excess
+[152s] ALL excess done
+[167s] ALL logit done
+[173s] ALL lgb done
+[372s] ALL boot done {'Random': 0.0049, 'Hours worked': 0.1002, 'Minor-injury count': 0.1027, 'Exposure-adjusted excess': 0.0046, 'Prior serious injuries': 0.0195, 'Logistic, 6 count terms': 0.1129, 'Logistic, full B': 0.1093, 'LightGBM B': 0.1086}
+[372s] NARR start excess
+[375s] NARR excess done
+[378s] NARR logit done
+[380s] NARR lgb done
+[421s] NARR boot done {'Random': 0.0363, 'Hours worked': 0.1724, 'Minor-injury count': 0.1837, 'Exposure-adjusted excess': 0.0414, 'Prior serious injuries': 0.0685, 'Logistic, 6 count terms': 0.1971, 'Logistic, full B': 0.1821, 'LightGBM B': 0.1689, 'LightGBM B+T': 0.1858}
+[421s] done

@@ -1,0 +1,22 @@
+Feature,% rows changed (end of t),% rows changed (end of t+1),Correlation with snapshot value (end of t)
+B_log_penalty_w8,25.2,5.66,0.951
+B_log_penalty_w4,25.08,5.6,0.905
+B_deg0304_w8,4.99,2.9,0.992
+B_deg0304_w4,4.78,2.74,0.974
+B_n_narr_w8,2.84,0.76,0.999
+B_narr_mean_chars_w8,2.84,0.76,0.988
+B_inj_rate_200k_w8,2.8,0.81,0.981
+B_n_narr_w4,2.79,0.71,0.997
+B_narr_mean_chars_w4,2.78,0.71,0.979
+B_inj_rate_200k_w4,2.73,0.75,0.978
+B_deg0506_w8,2.64,1.01,0.996
+B_deg0506_w4,2.56,0.96,0.988
+B_contractor_docs_w8,0.35,0.08,0.998
+B_contractor_docs_w4,0.35,0.08,0.994
+B_q_since_serious,0.22,0.12,0.969
+B_deg00_w8,0.2,0.03,1.0
+B_serious_w8,0.2,0.11,0.968
+B_deg00_w4,0.2,0.03,0.998
+B_serious_w4,0.18,0.08,0.94
+B_deg10_w8,0.05,0.01,0.974
+B_deg10_w4,0.05,0.01,0.946

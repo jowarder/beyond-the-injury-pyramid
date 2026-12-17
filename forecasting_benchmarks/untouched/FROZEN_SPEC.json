@@ -1,0 +1,49 @@
+{
+ "created_utc": "2026-12-16T02:29:37Z",
+ "origin": "2025Q3",
+ "outcome_quarters": "2026Q1-2026Q3",
+ "population": ">=10,000 hours in t-7..t",
+ "train": "origins 2001Q4-2024Q3 (incl. 2023Q1-Q2 buffer and 2023Q3-2024Q3 later-period origins), same population",
+ "primary_feature_version": "strict (point-in-time, end of quarter t)",
+ "secondary_feature_version": "orig (2026 snapshot)",
+ "primary_comparisons": [
+  "AUPRC and AUROC of LightGBM B (strict) with 95% mine-clustered CI",
+  "LightGBM B minus Logistic 6 count terms (AUPRC)",
+  "LightGBM B minus Hours worked (AUPRC)"
+ ],
+ "metrics": "AUROC, AUPRC, top-1%/5% precision, recall and lift, calibration slope/intercept, O/E; 1,000 mine-clustered bootstrap draws, seed 20261208",
+ "text_models": "not evaluated (no narrative features exist for 2025Q3 origins)",
+ "files": {
+  "predictions_strict.csv": "530276119273b154b4e3464802335e4c92505f1ef44a8b91a3e3a3b7c55fbe74",
+  "predictions_orig.csv": "470794cdc093bb5887f7009040ba93481413fdbc7c212f395574e87b8168c204",
+  "untouched.py": "8e8c825df47309492ee9f362824a9d4413f1fee42f2f5923267f8448700de455",
+  "evalcore.py": "cf8722cd9fcb60b0fcf59d621f368bd2878f35fcb14054bf88caba7b383350f5",
+  "build_pit.py": "caffd17ca80526b0848a14130300336079c1e7eefe2c024ab5d47c2f3157cadd"
+ },
+ "config_strict": {
+  "learning_rate": 0.0138822964521902,
+  "num_leaves": 86,
+  "min_child_samples": 399,
+  "feature_fraction": 0.7166010096518407,
+  "bagging_fraction": 0.8890973863284475,
+  "bagging_freq": 1,
+  "lambda_l2": 0.04758117484360679,
+  "max_depth": 4,
+  "n_estimators": 305
+ },
+ "n_train_strict": 716378,
+ "n_score_strict": 7132,
+ "config_orig": {
+  "learning_rate": 0.0138822964521902,
+  "num_leaves": 86,
+  "min_child_samples": 399,
+  "feature_fraction": 0.7166010096518407,
+  "bagging_fraction": 0.8890973863284475,
+  "bagging_freq": 1,
+  "lambda_l2": 0.04758117484360679,
+  "max_depth": 4,
+  "n_estimators": 305
+ },
+ "n_train_orig": 716378,
+ "n_score_orig": 7132
+}

@@ -1,0 +1,21 @@
+Feature version,Population,Model,AUROC,AUPRC (95% CI),Top-1% lift,Top-5% lift,Text ΔAUPRC (95% CI)
+2026 snapshot (as in paper),FULL,"Logistic, full B",0.812,0.113 (0.063–0.169),23.8,8.7,
+2026 snapshot (as in paper),FULL,LightGBM B,0.819,0.111 (0.064–0.165),23.2,8.8,
+2026 snapshot (as in paper),NARR,"Logistic, full B",0.775,0.182 (0.107–0.275),8.5,5.1,
+2026 snapshot (as in paper),NARR,LightGBM B,0.777,0.177 (0.109–0.266),8.0,5.4,
+2026 snapshot (as in paper),NARR,LightGBM B+T,0.780,0.179 (0.109–0.267),8.5,5.3,+0.0015 (-0.011 to +0.016)
+"Point-in-time, end of t+1",FULL,"Logistic, full B",0.812,0.109 (0.063–0.165),23.5,8.8,
+"Point-in-time, end of t+1",FULL,LightGBM B,0.820,0.109 (0.063–0.162),24.1,8.8,
+"Point-in-time, end of t+1",NARR,"Logistic, full B",0.775,0.181 (0.106–0.273),9.6,5.3,
+"Point-in-time, end of t+1",NARR,LightGBM B,0.777,0.183 (0.113–0.275),8.5,5.5,
+"Point-in-time, end of t+1",NARR,LightGBM B+T,0.781,0.183 (0.111–0.271),8.5,5.0,-0.0008 (-0.016 to +0.017)
+"Point-in-time, end of t",FULL,"Logistic, full B",0.811,0.108 (0.062–0.163),23.0,8.8,
+"Point-in-time, end of t",FULL,LightGBM B,0.818,0.107 (0.062–0.160),22.7,8.8,
+"Point-in-time, end of t",NARR,"Logistic, full B",0.775,0.180 (0.105–0.271),9.6,5.3,
+"Point-in-time, end of t",NARR,LightGBM B,0.782,0.188 (0.115–0.272),8.5,6.0,
+"Point-in-time, end of t",NARR,LightGBM B+T,0.783,0.182 (0.110–0.268),9.6,5.3,-0.0058 (-0.020 to +0.010)
+"Point-in-time, end of t, without modifiable enforcement fields",FULL,"Logistic, full B",0.812,0.110 (0.063–0.166),24.1,8.7,
+"Point-in-time, end of t, without modifiable enforcement fields",FULL,LightGBM B,0.819,0.108 (0.062–0.161),23.0,8.8,
+"Point-in-time, end of t, without modifiable enforcement fields",NARR,"Logistic, full B",0.773,0.182 (0.106–0.276),9.6,6.0,
+"Point-in-time, end of t, without modifiable enforcement fields",NARR,LightGBM B,0.783,0.169 (0.107–0.252),7.4,5.2,
+"Point-in-time, end of t, without modifiable enforcement fields",NARR,LightGBM B+T,0.784,0.186 (0.112–0.277),8.0,5.3,+0.0169 (-0.001 to +0.037)

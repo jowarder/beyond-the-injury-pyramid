@@ -1,0 +1,7 @@
+Features,Model,N,Events,AUROC,AUPRC (95% CI),Top-1% lift,Top-5% lift
+strict,LightGBM B,5085,188,0.781,0.188 (0.115–0.280),8.5,6.0
+strict,LightGBM B+T,5085,188,0.783,0.182 (0.110–0.280),9.5,5.3
+strict,LightGBM B (full-pop model),5085,188,0.783,0.177 (0.107–0.275),6.9,4.8
+orig,LightGBM B,5085,188,0.777,0.177 (0.107–0.275),8.0,5.4
+orig,LightGBM B+T,5085,188,0.780,0.179 (0.107–0.274),8.5,5.3
+orig,LightGBM B (full-pop model),5085,188,0.785,0.183 (0.110–0.279),8.0,5.1

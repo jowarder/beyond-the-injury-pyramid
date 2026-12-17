@@ -1,0 +1,9 @@
+orig FULL LightGBM B [0.111  0.1125 0.1127 0.1109 0.1118 0.1142 0.1108 0.1129 0.1131 0.1139]
+orig NARR LightGBM B [0.177  0.1839 0.1815 0.1854 0.1788 0.1735 0.1734 0.1795 0.184  0.1827]
+orig NARR LightGBM B+T [0.1785 0.1833 0.1832 0.1836 0.1854 0.1849 0.1788 0.1833 0.1848 0.1867]
+Traceback (most recent call last):
+  File "/tmp/w/code/seeds.py", line 6, in <module>
+    sys.argv=['x',ver,'0']; exec(src)
+                            ~~~~^^^^^
+  File "<string>", line 1, in <module>
+NameError: name 'orig' is not defined

@@ -1,0 +1,17 @@
+[537s] tuned {'learning_rate': 0.0138822964521902, 'num_leaves': 86, 'min_child_samples': 399, 'feature_fraction': 0.7166010096518407, 'bagging_fraction': 0.8890973863284475, 'bagging_freq': 1, 'lambda_l2': 0.04758117484360679, 'max_depth': 4, 'n_estimators': 305}
+[537s] FULL start excess
+[543s] FULL excess done
+[554s] FULL logit done
+[559s] FULL lgb done
+[684s] FULL boot done {'Random': 0.0087, 'Hours worked': 0.1037, 'Minor-injury count': 0.107, 'Exposure-adjusted excess': 0.0079, 'Prior serious injuries': 0.0242, 'Logistic, 6 count terms': 0.1176, 'Logistic, full B': 0.113, 'LightGBM B': 0.111}
+[685s] ALL start excess
+[691s] ALL excess done
+[707s] ALL logit done
+[715s] ALL lgb done
+[915s] ALL boot done {'Random': 0.0049, 'Hours worked': 0.1002, 'Minor-injury count': 0.1026, 'Exposure-adjusted excess': 0.0046, 'Prior serious injuries': 0.021, 'Logistic, 6 count terms': 0.1131, 'Logistic, full B': 0.1108, 'LightGBM B': 0.1063}
+[915s] NARR start excess
+[920s] NARR excess done
+[922s] NARR logit done
+[924s] NARR lgb done
+[966s] NARR boot done {'Random': 0.0363, 'Hours worked': 0.1724, 'Minor-injury count': 0.183, 'Exposure-adjusted excess': 0.0381, 'Prior serious injuries': 0.0701, 'Logistic, 6 count terms': 0.1965, 'Logistic, full B': 0.182, 'LightGBM B': 0.177, 'LightGBM B+T': 0.1785}
+[966s] done
