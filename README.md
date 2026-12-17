@@ -10,19 +10,17 @@ This folder holds the final manuscript, every result file cited in the paper (Su
 
 | Folder | Contents | Paper sections |
 |---|---|---|
-| `submission/` | The two files uploaded to the journal: `manuscript_final.docx`, `supplement_final.docx` | — |
 | `figures/` | Final figures, named by figure number (PNG; PDF where available) | Figures 1–4, S1–S4 |
 | `code/` | Main pipeline: download and lock, panel build, text features, Study 1 analysis, Studies 2–4, figures. See `code/README.md` | 2, 3.1, 3.2; S1–S6 |
 | `results/` | Result files and run logs from `code/` (Study 1–4 JSONs, audit, mechanisms, LLM check) | 3.1, 3.2; S2–S6 |
 | `prereg/` | Time-stamped plans (Stage 1, Studies 2–4), deviations log, discovery logs, freeze manifests and OpenTimestamps proofs (`*.ots`) | 2.3; S1, S7 |
-| `docs/` | Design audit note, redesign note, full study design | S5, S7 |
+| `docs/` | Design audit note and note on how the plans were time-stamped | S5, S7 |
 | `forecasting_benchmarks/` | Point-in-time features, benchmark rankings, leakage versions, seed check, untouched 2026 check (code, results, `FROZEN_SPEC.json`, frozen predictions) | Table 2, 2C, Fig. 3; S9, S12 |
 | `nonoverlapping_windows/` | Non-overlapping prediction windows and unique-event metrics | 3.2; Tables S6a–S6d |
 | `expected_count_and_borrowed_text/` | Expectation-model sensitivity and calibration; borrowed-text draws and positive control | 3.1, 3.2, Fig. 4; S10, S11 |
 | `covariate_attenuation/` | Stepwise covariate-attenuation ladder | Table 3; S13 |
 | `cross_domain/` | FRA rail replication of the borrowed-text control (code, results, raw FRA download) | 4.1; S14 |
 | `data/` | Data README, SHA-256 manifest of every input file, MSHA field definitions, data-access log | 2.1 |
-| `CITATION_AUDIT.md` | Check of every reference in the manuscript | — |
 
 ## How to reproduce
 
